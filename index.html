@@ -266,7 +266,7 @@
       }
 
       @media (min-width: 900px) {
-        .projects {
+        .projects:not(.projects-two-columns) {
           grid-template-columns: repeat(3, minmax(0, 1fr));
         }
       }
@@ -339,7 +339,7 @@
       <main>
         <section class="section" aria-labelledby="kids-title">
           <h2 class="section-title" id="kids-title">За най-малките</h2>
-          <div class="projects">
+          <div class="projects projects-two-columns">
             <a class="project" href="https://sdvoi-bukvichkite.lovable.app/">
               <div class="project-heading">
                 <img
@@ -417,7 +417,7 @@
 
         <section class="section" aria-labelledby="older-title">
           <h2 class="section-title" id="older-title">За по-големи ученици</h2>
-          <div class="projects">
+          <div class="projects projects-two-columns">
             <a class="project" href="https://chlenuvane.lovable.app/">
               <div class="project-heading">
                 <img
