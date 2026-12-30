@@ -84,7 +84,7 @@
       }
 
       .page {
-        width: min(100% - 48px, 848px);
+        width: min(100% - 48px, 1008px);
         margin: 0 auto;
         padding: 54px 0 34px;
       }
@@ -262,6 +262,12 @@
           animation-iteration-count: 1 !important;
           scroll-behavior: auto !important;
           transition-duration: 1ms !important;
+        }
+      }
+
+      @media (min-width: 900px) {
+        .projects {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
         }
       }
 
